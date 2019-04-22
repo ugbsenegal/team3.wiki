@@ -2,10 +2,13 @@ Projet/Team3
 Sujet : Mise en place d'une application MonIMC
 
 Description :
+
 L’indice de masse corporelle (IMC) permet d’évaluer rapidement votre corpulence simplement avec votre poids et votre taille, quel que soit votre sexe. Calculez rapidement votre IMC et découvrez dans quelle catégorie vous vous situez.
 
 Mode de Calcul :
+
 Il se calcule simplement en divisant le poids (en kg) par le carré de la taille (mètres).
+
 Un IMC normal se situe entre 18,5 et 25. 
 
 Interprétation des résultats de calcul d'IMC :
