@@ -4,13 +4,14 @@
 
 **Introduction**
 
-Afin d'appliquer les différentes notions enseignées au cours de notre troisième de la Licence a l’université Gaston Berger de Saint-Louis (UGB), nous nous sommes réunis en groupes de quatre et avons travaillés sur un projet informatique intitulé <<MonIMC>>. Étendu sur une durée d'un mois.
+Afin d'appliquer les différentes notions déçu au cours de d'unité d'enseignements développement Android en troisième année de la Licence a l’université Gaston Berger de Saint-Louis (UGB), nous nous sommes réunis en groupes de quatre et nous avons travaillés sur un projet informatique intitulé <<MonIMC>>. Étendu sur une durée d'un mois.
  Le but étant d'avoir, aux termes de notre projet, une application permettant de calculé l'indice de la masse corporelle d'un individu.
 À travers ce rapport nous développerons les différents points important de notre projet. Nous commencerons en premier lieu par la description de notre application, le mode de calcul et les différents résultats. Avant de terminer nous parlerons des différents problèmes rencontrés au cours de ce projet. Pour terminer, nous tirerons un bilan pour faire le point sur le résultat obtenu et sa concordance avec le sujet initial.
 
 **Description**
 
-L’indice de masse corporelle (IMC) permet d’évaluer rapidement votre corpulence simplement avec votre poids et votre taille, quel que soit votre sexe. Calculez rapidement votre IMC et découvrez dans quelle catégorie vous vous situez.
+L'indice de masse de corporelle est un indice permettant d’évaluer les risques pour la santé liés au surpoids ou à la maigreur.
+Il permet d’évaluer rapidement votre corpulence simplement avec votre poids et votre taille, quel que soit votre sexe.
 
 **Mode de Calcul**
 
@@ -19,16 +20,19 @@ Un IMC normal se situe entre 18,5 et 25.
 
 **différents résultats**
 
-Interprétation des résultats de calcul d'IMC :
-moins de 18,5: Insuffisance pondérale (maigreur) c'est à  dire que le poids du conjoint est en baisse;
+**Interprétation des résultats de calcul d'IMC** 
 
-18,5 à 25: Corpulence normale c'est à  dire que le poids est adéquat a la personne;
+VOTRE IMC EST TROP FAIBLE : VOUS ÊTES EN SITUATION DE MAIGREUR
+Si votre IMC est inférieur à 18,5, vous êtes maigre, au sens médical du terme. Aussi peut-il apparaître nécessaire pour vous de grossir : mais rien ne remplace une consultation chez le médecin, seul lui pourra vous donner la marche à suivre. Néanmoins, voici tous nos conseils pour vous aider à prendre du poids.
 
-25 à 30 : Surpoids, prise de poids de la personne du conjoint;
+VOTRE IMC EST NORMAL :
+Si votre IMC se situe entre 18,5 et 25, vous êtes de corpulence normale, c’est-à-dire que vous n’êtes ni en surpoids, ni maigre. Continuez à manger équilibré, à faire de l’exercice régulièrement : ce mode de vie sain est garant d’une bonne santé, sans oublier la notion de plaisir bien sûr !
 
-30 à 35 : Obésité c'est à dire un surpoids excessif.
+VOTRE IMC EST TROP ÉLEVÉ : VOUS ÊTES EN SURPOIDS
+Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre médecin vous recommandera certainement de perdre du poids pour revenir à un poids "normal". Une fois votre programme établi avec lui, vous pouvez consulter notre dossier "Régime" pour perdre du poids de manière saine et durable.
 
 **Différents problèmes rencontrés**
+
 Nous avons eu a rencontrés un problème concernant l'algorithme de calcul de IMC avec le langage Java et ensuit nous avons eu du problème a faire notre page historique et enfin nous avons eu un contrainte de temps qui nous a pas permis de finir le travaille
 
 
