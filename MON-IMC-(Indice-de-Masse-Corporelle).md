@@ -4,13 +4,13 @@
 
 **Introduction**
 
-Afin d'appliquer les différentes notions déçu au cours de d'unité d'enseignements développement Android en troisième année de la Licence a l’université Gaston Berger de Saint-Louis (UGB), nous nous sommes réunis en groupes de quatre et nous avons travaillés sur un projet informatique intitulé "MonIMC". Étendu sur une durée d'un mois.
- Le but étant d'avoir, aux termes de notre projet, une application permettant de calculé l'indice de la masse corporelle d'un individu.
-À travers ce rapport nous développerons les différents points important de notre projet. Nous commencerons en premier lieu par la description de notre application, le mode de calcul et les différents résultats. Avant de terminer nous parlerons des différents problèmes rencontrés au cours de ce projet. Pour terminer, nous tirerons un bilan pour faire le point sur le résultat obtenu et sa concordance avec le sujet initial.
+Afin d'appliquer les différentes notions déçu au cours de d'unité d'enseignements développement Android en troisième année de la Licence à l’université Gaston Berger de Saint-Louis (UGB), nous nous sommes réunis en groupes de quatre et nous avons travaillés sur un projet informatique intitulé "MonIMC". Étendu sur une durée d'un mois.
+ Le but étant d'avoir, aux termes de notre projet, une application permettant de calculer l'indice de la masse corporelle (IMC) d'un individu.
+À travers ce rapport nous développerons les différents points importants de notre projet. Nous commencerons en premier lieu par la description de notre application, le mode de calcul et les différents résultats. Avant de terminer nous parlerons des différents problèmes rencontrés au cours de ce projet. Pour terminer, nous tirerons un bilan pour faire le point sur le résultat obtenu et sa concordance avec le sujet initial.
 
 **Description**
 
-L'indice de masse de corporelle est un indice permettant d’évaluer les risques pour la santé liés au surpoids ou à la maigreur.
+L'Indice de Masse de Corporelle (IMC) est un indice permettant d’évaluer les risques pour la santé liés au surpoids ou à la maigreur.
 Il permet d’évaluer rapidement votre corpulence simplement avec votre poids et votre taille, quel que soit votre sexe.
 
 **Mode de Calcul**
@@ -33,7 +33,7 @@ Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre m�
 
 **Différents problèmes rencontrés**
 
-Nous avons eu a rencontrés un problème concernant l'algorithme de calcul de IMC avec le langage Java et ensuit nous avons eu du problème a faire notre page historique et enfin nous avons eu un contrainte de temps qui nous a pas permis de finir le travaille
+Nous avons eu a rencontrés un problème concernant l'algorithme de calcul de IMC avec le langage Java et ensuitE nous avons eu du problème a faire notre page historique et enfin nous avons eu un contrainte de temps qui nous a pas permis de finir le travail.
 
 
 **Bilan du résultat obtenu du projet**
@@ -41,7 +41,7 @@ Nous avons eu a rencontrés un problème concernant l'algorithme de calcul de IM
 Au départ le projet était reparti en trois parties 
 *  Partie du calcul d'IMC
 *  partie conseil et info
-* Partie Historique
+*  Partie Historique
 
 Nous avons eu à faire les deux premières parties par contrainte de temps nous avons pas pu finaliser la partie Historique
 
