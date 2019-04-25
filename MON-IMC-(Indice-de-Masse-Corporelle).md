@@ -4,8 +4,8 @@
 
 **Introduction**
 
-Afin d'appliquer les différentes notions déçu au cours de d'unité d'enseignements développement Android en troisième année de la Licence à l’université Gaston Berger de Saint-Louis (UGB), nous nous sommes réunis en groupes de quatre et nous avons travaillés sur un projet informatique intitulé "MonIMC". Étendu sur une durée d'un mois.
- Le but étant d'avoir, aux termes de notre projet, une application permettant de calculer l'indice de la masse corporelle (IMC) d'un individu.
+Afin d'appliquer les différentes notions vues en cours de l'unité d'enseignements développement mobile en troisième année de la Licence à l’Université Gaston Berger de Saint-Louis (UGB), nous nous sommes réunis en groupes de quatre et nous avons travaillés sur un projet informatique intitulé "MonIMC". Étendu sur une durée d'un mois.
+ Le but étant d'avoir, aux termes de notre projet, une application permettant de calculer l'Indice Masse Corporelle (IMC) d'un individu.
 À travers ce rapport nous développerons les différents points importants de notre projet. Nous commencerons en premier lieu par la description de notre application, le mode de calcul et les différents résultats. Avant de terminer nous parlerons des différents problèmes rencontrés au cours de ce projet. Pour terminer, nous tirerons un bilan pour faire le point sur le résultat obtenu et sa concordance avec le sujet initial.
 
 **Description**
@@ -33,7 +33,7 @@ Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre m�
 
 **Différents problèmes rencontrés**
 
-Nous avons eu a rencontrés un problème concernant l'algorithme de calcul de IMC avec le langage Java et ensuitE nous avons eu du problème a faire notre page historique et enfin nous avons eu un contrainte de temps qui nous a pas permis de finir le travail.
+Nous avons eu a rencontrés un problème concernant l'algorithme de calcul de IMC avec le langage Java et ensuitE nous avons eu du problème a faire notre page Historique et enfin nous avons eu un contrainte de temps qui nous a pas permis de finir le travail.
 
 
 **Bilan du résultat obtenu du projet**
@@ -43,6 +43,6 @@ Au départ le projet était reparti en trois parties
 *  partie conseil et info
 *  Partie Historique
 
-Nous avons eu à faire les deux premières parties par contrainte de temps nous avons pas pu finaliser la partie Historique
+Nous avons eu à faire les deux premières parties par contrainte de temps nous avons pas pu finaliser la partie Historique.
 
 
