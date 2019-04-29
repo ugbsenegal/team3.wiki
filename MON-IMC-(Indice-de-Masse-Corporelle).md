@@ -62,5 +62,6 @@ Nous avons eu à faire les deux premières parties par contrainte de temps nous 
 ### Mouhamed DIOUF
 ![DIOUF Mouhamed](https://github.com/ugbsenegal/team3/blob/master/FB_IMG_15295347194074808.jpg)
 ### Giresse Kifouani
+![giresse](https://github.com/ugbsenegal/team3/blob/master/IMG-20190429-WA0058.jpg)
 ### Adama DIALLO
 ![Adama Diallo](https://github.com/ugbsenegal/team3/blob/master/C360_2018-08-17-13-31-31-974.jpg)
