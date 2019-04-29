@@ -1,1 +1,0 @@
-![Video IMC](/home/diallodiery/MonIMC/video_monIMC.mp4)
