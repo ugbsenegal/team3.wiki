@@ -34,6 +34,7 @@ Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre m�
 # Capture d'écran de l'application
 ![page acceuil](https://github.com/ugbsenegal/team3/blob/master/Screenshot_2019-04-29-20-31-33.png)
 ![page calcul ](https://github.com/ugbsenegal/team3/blob/master/Screenshot_2019-04-29-20-32-08.png)
+![](https://github.com/ugbsenegal/team3/blob/master/Screenshot_2019-04-29-20-32-13.png)
 
 # Vidéo de l'application 
 
