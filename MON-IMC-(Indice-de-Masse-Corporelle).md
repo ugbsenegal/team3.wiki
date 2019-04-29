@@ -1,24 +1,24 @@
-**Projet/Team3**
+# Projet/Team3
 
-**Sujet : Mise en place d'une application de calcul d'IMC**
+# Sujet : Mise en place d'une application de calcul d'IMC
 
-**Introduction**
+## Introduction
 
 Afin d'appliquer les différentes notions vues en cours de l'Unité d'Enseignement(UE) de développement mobile en troisième année de la Licence à l’Université Gaston Berger de Saint-Louis (UGB), nous nous sommes réunis en groupes de quatre et nous avons travaillés sur un projet informatique intitulé "MonIMC". Étendu sur une durée d'un mois.
  Le but étant d'avoir, aux termes de notre projet, une application permettant de calculer l'Indice Masse Corporelle (IMC) d'un individu.
 À travers ce rapport nous développerons les différents points importants de notre projet. Nous commencerons en premier lieu par la description de notre application, le mode de calcul et les différents résultats. Avant de terminer nous parlerons des différents problèmes rencontrés au cours de ce projet. Pour terminer, nous tirerons un bilan pour faire le point sur le résultat obtenu et sa concordance avec le sujet initial.
 
-**Description**
+## Description
 
 L'Indice de Masse de Corporelle (IMC) est un indice permettant d’évaluer les risques pour la santé liés au surpoids ou à la maigreur.
 Il permet d’évaluer rapidement votre corpulence simplement avec votre poids et votre taille, quel que soit votre sexe.
 
-**Mode de Calcul**
+## Mode de Calcul
 
 Il se calcule simplement en divisant le poids (en kg) par le carré de la taille (mètres).
 Un IMC normal se situe entre 18,5 et 25.
 
-**différents résultats**
+## différents résultats
 
 **Interprétation des résultats de calcul d'IMC** 
 
@@ -31,12 +31,19 @@ Si votre IMC se situe entre 18,5 et 25, vous êtes de corpulence normale, c’es
 VOTRE IMC EST TROP ÉLEVÉ : VOUS ÊTES EN SURPOIDS
 Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre médecin vous recommandera certainement de perdre du poids pour revenir à un poids "normal". Une fois votre programme établi avec lui, vous pouvez consulter notre dossier "Régime" pour perdre du poids de manière saine et durable.
 
-**Différents problèmes rencontrés**
+# Capture d'écran de l'application
+
+
+# Vidéo de l'application 
+
+# APK de l'application
+
+## Différents problèmes rencontrés
 
 Nous avons eu a rencontrés un problème concernant l'algorithme de calcul de IMC avec le langage Java et ensuitE nous avons eu du problème a faire notre page Historique et enfin nous avons eu un contrainte de temps qui nous a pas permis de finir le travail.
 
 
-**Bilan du résultat obtenu du projet**
+## Bilan du résultat obtenu du projet
 
 Au départ le projet était reparti en trois parties 
 *  Partie du calcul d'IMC
@@ -46,3 +53,4 @@ Au départ le projet était reparti en trois parties
 Nous avons eu à faire les deux premières parties par contrainte de temps nous avons pas pu finaliser la partie Historique.
 
 
+# Auteurs
