@@ -41,6 +41,7 @@ Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre m�
 [ demo de l'application](https://www.youtube.com/watch?v=cpiz1OZ-dNM&feature=youtu.be)
 
 # APK de l'application
+[lien apk](https://github.com/ugbsenegal/team3/blob/master/app-debug.apk)
 
 ## Différents problèmes rencontrés
 
