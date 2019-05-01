@@ -72,5 +72,4 @@ Nous avons eu à faire les deux premières parties par contrainte de temps nous 
 ### Giresse Kifouani
 ![giresse](https://github.com/ugbsenegal/team3/blob/master/IMG-20190429-WA0058.jpg)
 ### Adama DIALLO
-![Adama DIALLO]
 ![Adama DIALLO](https://github.com/ugbsenegal/team3/blob/master/Adama.jpg)
