@@ -31,7 +31,7 @@ Si votre IMC se situe entre 18,5 et 25, vous êtes de corpulence normale, c’es
 VOTRE IMC EST TROP ÉLEVÉ : VOUS ÊTES EN SURPOIDS
 Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre médecin vous recommandera certainement de perdre du poids pour revenir à un poids "normal". Une fois votre programme établi avec lui, vous pouvez consulter notre dossier "Régime" pour perdre du poids de manière saine et durable.
 
-# Capture d'écran de l'application
+# Captures d'écran de l'application
 
 ## Page d'Accueil
 ![page accueil](https://github.com/ugbsenegal/team3/blob/master/accueil.png)
