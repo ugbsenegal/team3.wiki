@@ -32,9 +32,17 @@ VOTRE IMC EST TROP ÉLEVÉ : VOUS ÊTES EN SURPOIDS
 Si votre IMC est supérieur à 25, vous êtes en situation de surpoids. Votre médecin vous recommandera certainement de perdre du poids pour revenir à un poids "normal". Une fois votre programme établi avec lui, vous pouvez consulter notre dossier "Régime" pour perdre du poids de manière saine et durable.
 
 # Capture d'écran de l'application
+
+## Page d'Accueil
 ![page accueil](https://github.com/ugbsenegal/team3/blob/master/accueil.png)
+
+## Page Calcul IMC
 ![page calcul imc](https://github.com/ugbsenegal/team3/blob/master/calcul%20imc.png)
+
+## Page Conseil et Information
 ![page conseil & information](https://github.com/ugbsenegal/team3/blob/master/conseil%26info.png)
+
+## Page Historique
 ![page historique](https://github.com/ugbsenegal/team3/blob/master/historique.png)
 
 # Vidéo de l'application 
